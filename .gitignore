@@ -1,0 +1,5 @@
+/ssh-idea-board
+/.ssh/
+/data.json
+docs/
+.superpowers/
